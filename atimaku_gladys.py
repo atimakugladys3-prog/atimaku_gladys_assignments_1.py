@@ -53,7 +53,7 @@ class RecipeManager:
 if __name__ == "__main__":
     manager = RecipeManager()
 
-    r1 = Recipe("Chocolate Cake", ["flour", "sugar", "cocoa powder", "eggs"], "Dessert")
+    r1 = Recipe("Chocolate Cake", ["beans", "sugar", "cocoa powder", "eggs"], "Dessert")
     r2 = Recipe("Chicken Soup", ["chicken", "carrots", "onions", "salt"], "Soup")
     r3 = Recipe("Beef Stew", ["beef", "potatoes", "onions", "tomato sauce"], "Main Course")
 
